@@ -1,0 +1,17 @@
+server:
+  port:
+    8080
+  servlet:
+    context-path: /finance
+
+spring:
+  application:
+    name: finance
+  datasource:
+    url: jdbc:postgresql://localhost:5433/finance
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    validate-on-migrate: true
+    enabled: true

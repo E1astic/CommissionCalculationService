@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:17
+    container_name: db_finance
+    environment:
+      POSTGRES_DB: finance
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - finance_data:/var/lib/postgresql/data
+
+volumes:
+  finance_data:
