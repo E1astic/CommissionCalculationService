@@ -24,7 +24,7 @@ import java.time.OffsetDateTime;
 @AllArgsConstructor
 @Data
 @Builder
-public class FinanceTransaction {
+public class FinancialTransaction {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

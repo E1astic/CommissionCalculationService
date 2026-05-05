@@ -10,7 +10,7 @@ import ru.fil.finance.exception.LargeAmountException;
 import java.util.stream.Collectors;
 
 @RestControllerAdvice
-public class FinanceControllerAdvice {
+public class FinancialControllerAdvice {
 
     @ExceptionHandler({IllegalArgumentException.class, LargeAmountException.class})
     public ResponseEntity<String> handleException(Exception e) {
